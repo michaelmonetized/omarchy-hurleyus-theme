@@ -1,5 +1,7 @@
 # Hurleyus
 
+A submodule of https://github.com/michaelmonetized/dotfiles-quattro
+
 Catppuccin Mocha for Omarchy, with Hurleyus artwork and branding.
 
 Forked from the stock Omarchy Catppuccin theme. Terminals, editors, and the shell keep Mocha (`#1e1e2e`). The rest is Hurleyus.
