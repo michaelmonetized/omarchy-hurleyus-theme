@@ -19,19 +19,34 @@ cp ~/.config/omarchy/themes/hurleyus/branding/about.txt ~/.config/omarchy/brandi
 cp ~/.config/omarchy/themes/hurleyus/branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
 ```
 
+Boot unlock (Plymouth + SDDM), same path Lumon uses:
+
+```bash
+omarchy plymouth set by theme hurleyus
+```
+
+Or Omarchy menu → Style → Unlock → Hurleyus.
+
+Asahi U-Boot splash (the compiled-in 160×160 logo inside `u-boot-nodtb.bin`):
+
+```bash
+~/.config/omarchy/themes/hurleyus/branding/install-uboot-logo.sh
+```
+
 ## What's in here
 
 | File | What it does |
 | --- | --- |
 | `colors.toml` | Catppuccin Mocha. Omarchy generates Foot, Ghostty, Kitty, Alacritty, btop, Chromium, the shell, and the rest from this. |
 | `backgrounds/` | Hurleyus artwork |
-| `branding/` | About + screensaver ASCII, logo |
+| `branding/` | About + screensaver ASCII, logo, U-Boot splash |
 | `hyprland.lua` | 20px rounding, 20px gaps, Mocha borders |
 | `neovim.lua` | Catppuccin |
 | `vscode.json` | Catppuccin Mocha |
 | `icons.theme` | Yaru-purple |
 | `preview.png` | Theme picker preview |
-| `unlock.png` | Plymouth unlock art |
+| `unlock.png` | Plymouth / SDDM boot-unlock logo |
+| `preview-unlock.png` | Style → Unlock picker preview |
 
 ## Customize
 
