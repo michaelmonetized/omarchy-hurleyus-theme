@@ -1,10 +1,30 @@
 # Hurleyus
 
-A submodule of https://github.com/michaelmonetized/dotfiles-quattro
+Catppuccin Mocha for Omarchy, dressed in Hurley rally livery. Mocha everywhere the palette reaches — terminals, editors, shell — with the Audi quattro artwork carrying the rest.
 
-Catppuccin Mocha for Omarchy, with Hurleyus artwork and branding.
+Forked from the stock Omarchy Catppuccin theme. Part of https://github.com/michaelmonetized/dotfiles-quattro.
 
-Forked from the stock Omarchy Catppuccin theme. Terminals, editors, and the shell keep Mocha (`#1e1e2e`). The rest is Hurleyus.
+![Desktop](preview.png)
+
+## Screenshots
+
+| Desktop | Boot unlock |
+| --- | --- |
+| ![Desktop](preview.png) | ![Boot unlock](preview-unlock.png) |
+
+## Wallpapers
+
+Seven 4K walls, all pre-darkened so the bar and terminals stay readable. Cycle with `omarchy theme bg next` or pick one in Omarchy menu → Style → Background.
+
+| 01 · Canyon run | 02 · Hairpin |
+| --- | --- |
+| ![Canyon run](backgrounds/1-hurleyus.jpg) | ![Hairpin](backgrounds/2-hurleyus.jpg) |
+| **03 · The jump** | **04 · Donuts** |
+| ![The jump](backgrounds/3-hurleyus.jpg) | ![Donuts](backgrounds/4-hurleyus.jpg) |
+| **05 · Tunnel blast** | **06 · Service park** |
+| ![Tunnel blast](backgrounds/5-hurleyus.jpg) | ![Service park](backgrounds/6-hurleyus.jpg) |
+| **07 · Last light** | |
+| ![Last light](backgrounds/7-hurleyus.jpg) | |
 
 ## Install
 
@@ -40,7 +60,7 @@ Asahi U-Boot splash (the compiled-in 160×160 logo inside `u-boot-nodtb.bin`):
 | File | What it does |
 | --- | --- |
 | `colors.toml` | Catppuccin Mocha. Omarchy generates Foot, Ghostty, Kitty, Alacritty, btop, Chromium, the shell, and the rest from this. |
-| `backgrounds/` | Hurleyus artwork |
+| `backgrounds/` | 7× 3840×2160 JPEG walls |
 | `branding/` | About + screensaver ASCII, logo, U-Boot splash |
 | `hyprland.lua` | 20px rounding, 20px gaps, Mocha borders |
 | `neovim.lua` | Catppuccin |
@@ -52,7 +72,7 @@ Asahi U-Boot splash (the compiled-in 160×160 logo inside `u-boot-nodtb.bin`):
 
 ## Customize
 
-This is the jump-off point. Change `colors.toml`, drop art in `backgrounds/`, tweak rounding in `hyprland.lua`, swap branding, then:
+This is the jump-off point. Change `colors.toml`, drop art in `backgrounds/` (jpg, png, webp all work), tweak rounding in `hyprland.lua`, swap branding, then:
 
 ```bash
 omarchy theme set hurleyus
