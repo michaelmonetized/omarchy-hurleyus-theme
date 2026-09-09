@@ -28,11 +28,18 @@ Seven 4K walls, all pre-darkened so the bar and terminals stay readable. Cycle w
 
 ## Install
 
+Stock Omarchy 4.0.2+ drops `hyprland.lua` from anything `omarchy theme install` clones — that's the 20px rounding and gaps. Install it as your own copy:
+
 ```bash
-omarchy theme install https://github.com/michaelmonetized/omarchy-hurleyus-theme
+git clone https://github.com/michaelmonetized/omarchy-hurleyus-theme \
+  ~/.local/share/themes/hurleyus
+ln -sfn ~/.local/share/themes/hurleyus ~/.config/omarchy/themes/hurleyus
+omarchy theme set hurleyus
 ```
 
-Or Omarchy menu → Install → Style → Theme with that URL.
+A symlink (or a directory with no `.git`) is treated as yours. A nested `.git` is treated as a stranger's theme, and the Lua never loads.
+
+If this theme lives in a parent dotfiles repo as a submodule, clone with `--recurse-submodules`. A submodule's `.git` is a file, not a directory, so staging keeps the Lua.
 
 Optional branding after install:
 
