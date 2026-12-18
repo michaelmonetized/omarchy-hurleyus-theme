@@ -48,7 +48,7 @@ cp ~/.config/omarchy/themes/hurleyus/branding/about.txt ~/.config/omarchy/brandi
 cp ~/.config/omarchy/themes/hurleyus/branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
 ```
 
-Boot unlock (Plymouth + SDDM), same path Lumon uses:
+Boot unlock (Plymouth + SDDM on legacy Omarchy 3.x / Plymouth setups; Omarchy 4.x uses `colors.toml` for boot splash):
 
 ```bash
 omarchy plymouth set by theme hurleyus
@@ -86,6 +86,14 @@ omarchy theme set hurleyus
 ```
 
 Do not ship Foot/Ghostty/Alacritty palettes in the theme. Those files block Omarchy's templates and you get a black terminal. `colors.toml` is the palette.
+
+## Validation
+
+Run the offline local CI checks (TOML/JSON/Lua/Bash syntax, required theme files, README links, and `gitleaks`):
+
+```bash
+./scripts/ci-local.sh --strict
+```
 
 ## Credits
 
