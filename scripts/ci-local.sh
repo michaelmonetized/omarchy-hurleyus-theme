@@ -360,9 +360,11 @@ for rel in sorted(set(files)):
     p = Path(rel)
     if not p.is_file() or p.is_symlink():
         continue
-    raw = p.read_bytes()
-    if b"\x00" in raw[:4096]:
-        continue
+    with p.open("rb") as fh:
+        head = fh.read(4096)
+        if b"\x00" in head:
+            continue
+        raw = head + fh.read()
     text = raw.decode("utf-8", errors="ignore")
     low = text.lower()
     if aur_re.search(text):
